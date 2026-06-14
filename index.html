@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pizza Restaurant – Fresh dough, melty cheese, bold flavors. Dine in or order your favourite pizza today."
+    />
+    <title>Pizza Restaurant – Craving a Chessy Pizza?</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="#" class="logo" aria-label="Pizza Restaurant Home">
+          <span class="logo-icon" aria-hidden="true">🍕</span>
+          <span class="logo-text">Pizza Restaurant</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <nav id="primary-nav" aria-label="Primary navigation">
+          <ul role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#blog">Blogs</a></li>
+            <li><a href="#testimony">Testimony</a></li>
+            <li><a href="#find-us">Find Us</a></li>
+            <li><a href="#team">Our Team</a></li>
+          </ul>
+        </nav>
+
+        <div class="social-icons" aria-label="Social media links">
+          <a href="#" aria-label="Follow us on Instagram"
+            ><i class="bi bi-instagram" aria-hidden="true"></i
+          ></a>
+          <a href="#" aria-label="Follow us on Facebook"
+            ><i class="bi bi-facebook" aria-hidden="true"></i
+          ></a>
+          <a href="#" aria-label="Chat on WhatsApp"
+            ><i class="bi bi-whatsapp" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section class="hero" aria-label="Hero banner">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1>Craving for a<br />chessy pizza?</h1>
+          <div class="hero-divider" aria-hidden="true"></div>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus
+            ac placerat dui. Vestibulum ut felis et lorem porta congue vitae nec
+            turpis. Aliquam quis leo at nunc tempor faucibus ac massa.
+          </p>
+          <a href="#menu" class="btn-primary">Explore Menu</a>
+        </div>
+      </section>
+
+      <!-- ========== ABOUT US ========== -->
+      <section
+        id="about"
+        class="section about-section"
+        aria-labelledby="about-heading"
+      >
+        <div class="section-header">
+          <h2 id="about-heading">ABOUT US</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+        <div class="about-body">
+          <div class="about-text">
+            <div class="about-accent" aria-hidden="true"></div>
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s, when an unknown printer took a galley of
+              type and scrambled it to make a type specimen book. It has
+              survived not only five centuries, but also the leap into
+              electronic typesetting, remaining essentially unchanged.
+            </p>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1556742393-d75f468bfcb0?w=600&q=80"
+              alt="Chef kneading fresh pizza dough in a large bowl"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== MENU ========== -->
+      <section
+        id="menu"
+        class="section menu-section"
+        aria-labelledby="menu-heading"
+      >
+        <div class="section-header">
+          <h2 id="menu-heading">MENU</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+        <p class="menu-intro">
+          Explore the wide range of pizza baked in fresh dough and vegetables.
+          Our pizza will tempt all your excitement and senses. Made with a
+          delicate balance of everything cheesy and spicy, you will get to
+          savour the best pizza in town.
+        </p>
+
+        <div class="menu-grid">
+          <article class="menu-item" aria-label="Margherita Classic">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=80"
+              alt="Margherita Classic pizza with fresh basil and mozzarella"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>Margherita Classic</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" aria-label="Pepperoni Feast">
+            <img
+              src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=200&q=80"
+              alt="Pepperoni Feast pizza loaded with spiced pepperoni slices"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>Pepperoni Feast</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" aria-label="BBQ Chicken">
+            <img
+              src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=200&q=80"
+              alt="BBQ Chicken pizza with smoky barbecue sauce and grilled chicken"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>BBQ Chicken</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" aria-label="Veggie Delight">
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=200&q=80"
+              alt="Veggie Delight pizza topped with fresh colourful vegetables"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>Veggie Delight</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" aria-label="Garden Salad">
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&q=80"
+              alt="Fresh garden salad with greens, cherry tomatoes and dressing"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>Garden Salad</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" aria-label="Milkshake">
+            <img
+              src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=200&q=80"
+              alt="Creamy chocolate milkshake served in a tall glass"
+              loading="lazy"
+            />
+            <div class="menu-item-info">
+              <h3>Milkshake</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Phasellus ac placerat dui.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========== CAROUSEL ========== -->
+      <section
+        class="section carousel-section"
+        aria-labelledby="carousel-heading"
+      >
+        <div class="section-header">
+          <h2 id="carousel-heading">Carousel</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div
+          id="pizzaCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          aria-label="Featured pizza images"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#pizzaCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#pizzaCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#pizzaCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#pizzaCarousel"
+              data-bs-slide-to="3"
+              aria-label="Slide 4"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#pizzaCarousel"
+              data-bs-slide-to="4"
+              aria-label="Slide 5"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&q=80"
+                class="d-block w-100"
+                alt="Veggie pizza with fresh toppings on a wooden board surrounded by ingredients"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=80"
+                class="d-block w-100"
+                alt="Close-up of a Margherita pizza with melted cheese and basil"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=900&q=80"
+                class="d-block w-100"
+                alt="Pepperoni pizza fresh out of the oven"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=80"
+                class="d-block w-100"
+                alt="Four-cheese pizza on a rustic table"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=900&q=80"
+                class="d-block w-100"
+                alt="BBQ chicken pizza sliced and served with dipping sauce"
+              />
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#pizzaCarousel"
+            data-bs-slide="prev"
+            aria-label="Previous slide"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#pizzaCarousel"
+            data-bs-slide="next"
+            aria-label="Next slide"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========== GALLERY ========== -->
+      <section
+        class="section gallery-section"
+        aria-labelledby="gallery-heading"
+      >
+        <div class="section-header">
+          <h2 id="gallery-heading">Gallery</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="gallery-grid" role="list">
+          <div class="gallery-main" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700&q=80"
+              alt="Signature veggie pizza with colourful toppings displayed on a wooden board"
+              loading="lazy"
+            />
+          </div>
+          <div class="gallery-side" role="list">
+            <div role="listitem">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=350&q=80"
+                alt="Margherita pizza with a golden crust"
+                loading="lazy"
+              />
+            </div>
+            <div role="listitem">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=350&q=80"
+                alt="Fresh garden salad with vibrant vegetables"
+                loading="lazy"
+              />
+            </div>
+            <div role="listitem">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=350&q=80"
+                alt="Close-up of a gourmet burger from our sides menu"
+                loading="lazy"
+              />
+            </div>
+            <div role="listitem">
+              <img
+                src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=350&q=80"
+                alt="Creamy milkshake served with a red straw"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== FIND US ========== -->
+      <section
+        id="find-us"
+        class="section findus-section"
+        aria-labelledby="findus-heading"
+      >
+        <div class="section-header">
+          <h2 id="findus-heading">FIND US</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="findus-body">
+          <div class="findus-info">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              e.
+            </p>
+            <address>
+              <div class="contact-row">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                <span>Location XYZ, XYZ Colony, Delhi</span>
+              </div>
+              <div class="contact-row">
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <div>
+                  <a href="tel:+123456789">123-456-789</a><br />
+                  <a href="tel:+987654321">987-654-321</a>
+                </div>
+              </div>
+            </address>
+          </div>
+
+          <div class="findus-map">
+            <iframe
+              title="Restaurant location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.83923192776!2d77.06889754725782!3d28.52758200617607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              aria-label="Map showing restaurant location in Delhi"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" aria-label="Pizza Restaurant home">
+            <span class="footer-logo-icon" aria-hidden="true">🍕</span>
+          </a>
+        </div>
+
+        <div class="footer-contact" aria-label="Footer contact details">
+          <div class="footer-row">
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <a href="mailto:mailid@gmail.com">mailid@gmail.com</a>
+          </div>
+          <div class="footer-row">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <div>
+              <a href="tel:+123456789">123-456-789</a><br />
+              <a href="tel:+987654321">987-654-321</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Pizza Restaurant. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Dynamic year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile nav toggle
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector("#primary-nav");
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        nav.classList.toggle("open");
+      });
+
+      // Close nav on link click (mobile)
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    </script>
+  </body>
+</html>
